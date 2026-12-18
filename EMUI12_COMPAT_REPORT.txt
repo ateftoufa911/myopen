@@ -1,0 +1,6 @@
+./app/src/main/AndroidManifest.xml:48: <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+./app/src/main/java/com/oc/ide/oauth/CustomTabLauncher.java:70: if ("com.google.android.gms".equals(pkg)) return false;
+./app/src/main/java/com/oc/ide/ui/MainActivity.java:422: if (checkSelfPermission("android.permission.POST_NOTIFICATIONS")
+./app/src/main/java/com/oc/ide/ui/MainActivity.java:426: requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"},
+./app/src/main/java/com/oc/ide/ui/MainActivity.java:841: if (checkSelfPermission("android.permission.POST_NOTIFICATIONS")
+./app/src/main/java/com/oc/ide/ui/splash/SplashExitInstaller.java:17: if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
